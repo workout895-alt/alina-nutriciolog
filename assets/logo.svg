@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="g" cx="35%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#fffdfb"/>
+      <stop offset="100%" stop-color="#f4e6df"/>
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" rx="128" fill="url(#g)"/>
+  <circle cx="128" cy="128" r="114" fill="none" stroke="#c5985f" stroke-width="2.2" opacity="0.78"/>
+  <circle cx="128" cy="128" r="106" fill="none" stroke="#3d282b" stroke-width="1" opacity="0.28"/>
+  <text x="128" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" letter-spacing="3.5" fill="#a87946">NUTRITION</text>
+  <text x="128" y="146" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600" font-size="70" fill="#3d282b">А</text>
+  <path d="M84 164 H172" stroke="#c5985f" stroke-width="1.5" opacity="0.8"/>
+  <text x="128" y="188" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" letter-spacing="3.2" fill="#3d282b">АЛИНА</text>
+  <path d="M128 46 C133 52, 133 60, 128 65 C123 60, 123 52, 128 46 Z" fill="#c5985f" opacity="0.85"/>
+</svg>
